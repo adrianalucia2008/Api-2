@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # api_2
 
 A new Flutter project.
@@ -15,3 +16,6 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# Api-2
+>>>>>>> a7a21e71d7adf7997d08b3478aaf141d62141e77
